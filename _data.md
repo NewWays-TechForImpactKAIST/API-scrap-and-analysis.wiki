@@ -1,0 +1,1 @@
+* credentials.json : OAuth 2.0 클라이언트 ID로 생성해야 한다 [관련이슈](https://github.com/NewWays-TechForImpactKAIST/main/issues/12)
