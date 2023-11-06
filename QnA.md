@@ -1,6 +1,6 @@
 Q circular import error in `requests.py`
 
-A `python3 scrap/utils/spreadsheet.py` 말고 `python3 -m scrap.utils.spreadsheet`. 모듈을 다 패키지화했기 때문.
+A `python3 scrap/utils/spreadsheet.py` 말고 `python3 -m scrap.utils.spreadsheet` 로 실행하기. 모듈을 다 패키지화했기 때문.
 
 ***
 
