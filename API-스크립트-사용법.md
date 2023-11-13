@@ -25,6 +25,7 @@
 
 ### 후보자 API
 `usage: python -m API.candidate [-h] [--drop-columns DROP_COLUMNS] [--save-method {excel,mongo}] sgTypecode sgIds`
+
 당선자 API와 동일 (다른 부분만 기재)
 
 #### Options
