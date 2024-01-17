@@ -35,3 +35,5 @@ export PATH=$PATH:~/playground/techforimpact/main/_data/chromedriver-linux64 추
 source ~/.zshrc
 chmod +x ~/playground/techforimpact/main/_data/chromedriver-linux64/chromedriver
 ```
+
+물론 이렇게 한 다음에는 가상환경이 풀려있을 것이므로 https://github.com/NewWays-TechForImpactKAIST/API-scrap-and-analysis?tab=readme-ov-file#%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%8B%A4%ED%96%89-%EA%B3%BC%EC%A0%95 에 나온 대로 가상환경을 다시 로딩해주자.
